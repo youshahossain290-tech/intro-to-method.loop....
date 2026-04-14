@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Document</title>
+</head>
+<body>
+    
+    <center>
+        <h1 style="color: aquamarine;">YOWAMO!</h1>
+        <P>Setting a default value to a function parameter.</P>
+        <p id="result"></p>
+
+        <script>
+            function MyFunction(x, y = 25) {
+                return x * y
+            }
+            document.getElementById("result").innerHTML = MyFunction(6);
+        </script>
+    </center>
+</body>
+</html>
